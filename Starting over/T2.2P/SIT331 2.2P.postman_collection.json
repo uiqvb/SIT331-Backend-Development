@@ -1,0 +1,262 @@
+{
+	"info": {
+		"_postman_id": "f3a7d1aa-9a30-447b-bb06-99ab55337ccb",
+		"name": "SIT331 2.2P",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50995287",
+		"_collection_link": "https://winter-spaceship-3080127.postman.co/workspace/Manit-Khera's-Workspace~f40ed51c-9be8-46f3-8bb1-d1aad699d2f1/collection/50995287-f3a7d1aa-9a30-447b-bb06-99ab55337ccb?action=share&source=collection_link&creator=50995287"
+	},
+	"item": [
+		{
+			"name": "entry",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "readCommands",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-commands",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-commands"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "moveCommands",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-commands/move",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-commands",
+						"move"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "readCommand",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-commands/2",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-commands",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "createCommand",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"JUMP\",\r\n  \"isMoveCommand\": false\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-commands",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-commands"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "updateCommand",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 5,\r\n  \"name\": \"DOUBLE MOVE\",\r\n  \"isMoveCommand\": true\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-commands/5",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-commands",
+						"5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "readMap",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-map",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-map"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "verifyCoordinate",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-map/10-10",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-map",
+						"10-10"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "updateMap",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"width\": 7,\r\n    \"height\": 7\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/robot-map",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"robot-map"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "intentionalError",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{api-host}}:{{port}}/intentional-error ",
+					"protocol": "http",
+					"host": [
+						"{{api-host}}"
+					],
+					"port": "{{port}}",
+					"path": [
+						"intentional-error "
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,42 @@
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\T1.1P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\T1.1P.AssemblyInfoInputs.cache
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\T1.1P.AssemblyInfo.cs
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\T1.1P.csproj.CoreCompileInputs.cache
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\bin\Debug\net8.0\T1.1P.exe
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\bin\Debug\net8.0\T1.1P.deps.json
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\bin\Debug\net8.0\T1.1P.runtimeconfig.json
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\bin\Debug\net8.0\T1.1P.dll
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\bin\Debug\net8.0\T1.1P.pdb
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\T1.1P.dll
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\refint\T1.1P.dll
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\T1.1P.pdb
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\T1.1P.genruntimeconfig.cache
+C:\Users\Manit Khera\Documents\Manit Backend sub's\T1.1P\obj\Debug\net8.0\ref\T1.1P.dll
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\bin\Debug\net8.0\T1.1P.exe
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\bin\Debug\net8.0\T1.1P.deps.json
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\bin\Debug\net8.0\T1.1P.runtimeconfig.json
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\bin\Debug\net8.0\T1.1P.dll
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\bin\Debug\net8.0\T1.1P.pdb
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\T1.1P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\T1.1P.AssemblyInfoInputs.cache
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\T1.1P.AssemblyInfo.cs
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\T1.1P.csproj.CoreCompileInputs.cache
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\T1.1P.dll
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\refint\T1.1P.dll
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\T1.1P.pdb
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\T1.1P.genruntimeconfig.cache
+C:\Users\Manit Khera\Documents\SIT331-Submissions\T1.1P\obj\Debug\net8.0\ref\T1.1P.dll
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\bin\Debug\net8.0\T1.1P.exe
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\bin\Debug\net8.0\T1.1P.deps.json
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\bin\Debug\net8.0\T1.1P.runtimeconfig.json
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\bin\Debug\net8.0\T1.1P.dll
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\bin\Debug\net8.0\T1.1P.pdb
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\T1.1P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\T1.1P.AssemblyInfoInputs.cache
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\T1.1P.AssemblyInfo.cs
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\T1.1P.csproj.CoreCompileInputs.cache
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\T1.1P.dll
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\refint\T1.1P.dll
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\T1.1P.pdb
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\T1.1P.genruntimeconfig.cache
+C:\Users\Manit Khera\Documents\Studies everything\SIT331-Submissions\T1.1P - Copy\obj\Debug\net8.0\ref\T1.1P.dll
